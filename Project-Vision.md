@@ -1,14 +1,10 @@
-
 # Executive Summary
 
-What we’ll be working on is an Employee Management System (EMS). As the name suggests, it’s meant to be a system to manage employees - mostly keeping track of all employee details, what departments they’re working on, their wages and their join dates.
+The life of a farmer has never been easy, with long hours daily, be it plowing away at the soil or rearing the animals under the swealtering heat, praying for a bountiful harvest every season; life is not easy for them. With the advent of supermarkets and chemically enhanced vegetables and animal meat, the numbers of farmers are slowly dwindling. They are having difficulty sustaining their livelihood. 
 
-Nowadays, as companies get larger and larger, more sophisticated systems beyond mere paper and pencil are needed to accurately keep track of employees. Especially as companies expand with more branches and transferring records from branch to branch becomes far more than a simple chore, a faster alternative is required. Preferably a digital one too, as digital copies are far easier to maintain and peruse than paper, and will also be more convenient to use going forward as more and more systems make the move to a digital format.
+What we aim to do is to create a website that allows the farmers to better connect with clients. The website will be a medium for chef's to order fresh produce straight from the farmer. These days, farmers are still reliant on the Farmer's market to sell their produce, but customers would rather the convenience of purchasing their groceries through supermarkets. While farmers can still sell their produce to supermarkets, they lose profits as the supermarkets would want those produce at a discounted rate. 
 
-In order to perform this task, the software we’re working on will need to be able to keep comprehensive logs on all employees in a given company, while being flexible enough to accommodate different company structures, such as different departments. It will also be able to generate simplified reports in an easy to read format for the higher ups to read.
-
-In the future, as we develop the system, it should eventually gain the ability to generate more advanced reports for different purposes, as well as be able to manage leaves. There can also be a space for performance ratings and other comments to help companies get maximum use out of their employees, and even skill ratings in certain areas. These can help identify staff who are in need of training, or can be shifted to another role where they can do more good. The system should also incorporate permissions to ensure that only authorized people can access certain information and perform certain tasks.
-
+What we are offering is an alternative that maximizes the farmers profit margins, as we do not take percentage cuts but rather, a one-time payment. So in the long run, farmers would definitely have a better profit margin overall.
 
 ***
 # Initial Architecture
@@ -21,37 +17,48 @@ Alternatively there’s also the peer-to-peer architecture, which would allow th
 ***
 
 # Problem
-In every company regardless of size, there will always be employees. Years ago, the way employers kept track of their employees is through documentation. Each employee had an individual file, stored away in a file cabinet. This method of employee management was all that companies could do back then, and it had many weaknesses. Any changes had to be performed manually with a pen, the files were made of paper, so they were susceptible to water damage and writing errors. They also did not account for human error, such as when a person working on the file missed out a field or so. 
-With the advent of computers, having a good employee management system allows a company to have some peace of mind when it comes to keeping track of their employees. This service is valuable to our organization as it also applies to us, as we have employees to manage and also this is our source of revenue as we are the developers for this project.
+
+In this day and age, farming has become more uncommon than before. People don't want to become farmers due to the large amounts of work required to be done, only to have difficulty selling the produce. Farmer's relied on selling their produce at Farmer's market, only to see the slowly dwindling number of customers there as people prefer to shop at giant supermarkets these days for convenience purposes. The other option they have is to sell their produce to large supermarket corporations - at a discounted rate, causing them to earn even less than they potentially would - leaving farmers struggling to make ends meet. Farmer's also find it difficult to sell their produce as they have to live far from the city in order to grow large amounts of produce (due to space requirements of a farm), and large corporations would rather buy from suppliers that sell chemically enhanced produce as it is cheaper and quicker to produce.
+
+However, with the advent of computers, and the ever growing internet accessibility means that farmer's can now access the internet from the comfort of their own homes. Having their own website to sell their produce allows the farmer to market their products better, reaching out to a very large audience that is the internet. This service is valuable to us developers as, it is our trade to develop software and this helps keep farming community going strong, supplying clean and healthy food produces that we consume on a daily basis.
 
 ***
 # Scope/Initial Requirements
-In this day and age, there are thousands of companies globally with varying sizes, and all of them share one need in common – the need for an easier way to manage their employees. One solution to their problems is an Employee Management System. An Employee Management System is a program that allows a company to more efficiently manage their employees, by providing an easy-to-use, and secure platform for them to use. This program will allow administrators to add, remove or modify an employee’s record with ease. It is also secure, as the data can be stored on a cloud – as insurance for the company should they face any hardware malfunction. In the end, our goal is to create an Employee Management System for companies to purchase and use. It should be noted however, that this program mainly functions as a Management System for Employee tracking, and should not be used for anything else as the program has its limitations. The limitations involve most anything outside the scope of this project, so it will not function well as an inventory management system, for example. The current stakeholders are the development team, and our goal is as follows:
 
--	To create a usable Employee Management System
--	To improve the User Interface of the system
--	To improve on the functionality of the system
--	To make life easier for administrators in the HR department of companies
--	To fix any bugs or issues in the system
+With the problem mentioned above, the goal of this project is to create a website for the farmer to use and sell his/her produce online, instantly connecting them to clients like chef's working in restaurants; and chef's are known to be returning clients as they need fresh produce every day. The limitations of this website is that it is mainly catered towards farmer's and chef's, as the larger objective for this entire project is to bridge the gap for farmer's, making it easier for them to sell their produce.
+
+The main stakeholders for this project:
+- Farmer's
+- Developer's
+- Chef's
+
+The goals of the stakeholders are:
+- To have a stable and functional website
+- To have a website that is pleasant to the eyes
+- To have a website that is simple to use
 
 ![](usecase.PNG)
 
 ***
 
 # Cost estimation & Funding strategy
-The estimated cost of the project ranges from rm3600 – rm5000, depending on additional functionalities outside of our project scope. Our pricing follows a fixed rate as our working hours are not stable, and since we are students, we work on it while keeping in mind the deadline. The approach that we are taking in order to get the funding for this, is that we are requesting for 25% of the cost as a deposit in order for us to start working on the project.
+
+The estimated cost of the project ranges from rm2000 - rm6000, pending on additional functionalities. Our pricing follows a fixed rate as we the developers do not have have stable working hours as we are students. We are however, strict with deadlines to ensure that we always deliver the product punctually. Our funding strategy involves requesting for a deposit payment by our customer; usually around 25% of the cost up front in order for us to support ourselves while working on the project.
 
 ***
 # Release Plan
+
 ![](gantt.PNG)
 
 ***
 # Risk Management Strategy
+
 Management of risk is a vital task for the Project Leader/Manager. The initial task is to identify the potential risk posed to the project which can be seen in the Initial Risk List after the project team discussed and identified them. The mitigation strategies implemented are going to be discussed below.
 
 ***
 
 # Initial Risk List
+
 This is the initial risk list; the risks are listed in priority order from top to bottom. Descriptions are provided below the table. Risks with a pre-mitigation magnitude of 2.0 or below are not listed.
 
 ***
@@ -60,7 +67,7 @@ This is the initial risk list; the risks are listed in priority order from top t
 ![](risk_2.PNG)
 
 # Software development process: 
-
+![](scrum.PNG)
 ## Agile Methodology (Scrum Agile Model)
 The Scrum Agile Model is inspired by the Iterative and Incremental model, It defines a way for a team to work to reach a common goal. This development lifecycle recognizes and assumes that requirements and goals need to change and challenges the assumptions within traditional waterfall model approaches. The Scrum model is a data-driven approach to sharing information and process improvements.
 
@@ -104,9 +111,11 @@ iii.	Spring Review & Retrospective
 •	Product owner may really want a fixed sprint (since it will be a working product in development)
 
 An indication of the process being followed (if applicable).
+
 # Other project details (where applicable): 
+
 a.	Team Makeup (resourcing plan)
-- The team consists of 3 developers. Lee Hon Meng, Asad Iqbal, and Ivan Kho Wen How. Asad and Lee are in charge of the programming and bug fixing side of the project, whereas Ivan is in charge of the visual elements of the project.
+- The team consists of 2 developers. Lee Hon Meng and Asad Iqbal. Lee is mainly in charge of the programming and debugging department whereas Asad is mainly in charge of the visual elements and is also part of the programming department.
 
 b.	Budget Constraints
 - We have a very limited budget, but we do not have much to pay for.
@@ -123,4 +132,3 @@ d.	Escalation Procedures
 e.	Governance Strategy.
 - Our governance strategy is rather non-hierarchical. Each member has their own specialities, and since there are so few of us in the team, we are a very tight knit team where decisions made are approved by most, if not all of the members. We believe in working together as a team, so that the final product can be as close as possible to what we originally envisioned.
 
-![](scrum.PNG)
