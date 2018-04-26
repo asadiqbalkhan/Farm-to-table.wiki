@@ -9,7 +9,7 @@ What we are offering is an alternative that maximizes the farmers profit margins
 
 ***
 # Initial Architecture
-
+![](mvc.PNG)
 The initial software architecture pattern being used in the development process is the Model View Controller (MVC). As the working platform is a web application the use of MVC is the best selection for architecting as it is the most widely used pattern to implement user interfaces. The MVC divides the application into three interconnected parts. This is done to separate internal representation of information allowing efficient code reuse and parallel development.
 The model is responsible for managing the data of the application, it receives user input from the controller. The view means presentation of the model in a format whereas the controller responds to the user input and performs interactions on the data model objects. Controller receives the input, optionally validating and then passing it to the input model.
 
