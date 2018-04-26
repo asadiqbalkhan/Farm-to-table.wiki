@@ -29,7 +29,7 @@ The model is responsible for managing the data of the application, it receives u
 ## Controller = BROWSER
 ![](control.PNG)
 
-Alternatively there’s also the peer-to-peer architecture, which would allow the employee records to be accessed from any computer with the software installed. However, it would then open up the records to easier tampering so it would be more secure to have the software operate on a single main server and allow clients to connect to it instead. The records are unlikely to be updated on an hourly basis, so there is no need for them to be constantly available for editing after all.
+Alternatively we considered using the Layered Architecture, even though initially it may seem that the model is similar to the model-view-controller (MVC) concept;however, they are different.The difference derives from the rule in a three tier architecture is that the client tier never communicates directly with the data tier;in a three-tier model all communication must pass through the middle tier which provides an efficient filter.Conceptually the layered architecture commonly known as the 3-tier is linear, where as the MVC is triangular: As it can be seen in the diagram above the view sends updates to the controller , the controller updates the model, and the view is displayed after being updated from the model As we are developing a web based application the layered architecture caters to the fact that the nature of the Web is itself layered: has formats over protocols and uses client-server model. 
 
 
 ***
