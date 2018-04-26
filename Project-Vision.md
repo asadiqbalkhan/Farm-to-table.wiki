@@ -67,7 +67,7 @@ This is the initial risk list; the risks are listed in priority order from top t
 ![](risk_2.PNG)
 
 # Software development process: 
-
+![](scrum.PNG)
 ## Agile Methodology (Scrum Agile Model)
 The Scrum Agile Model is inspired by the Iterative and Incremental model, It defines a way for a team to work to reach a common goal. This development lifecycle recognizes and assumes that requirements and goals need to change and challenges the assumptions within traditional waterfall model approaches. The Scrum model is a data-driven approach to sharing information and process improvements.
 
@@ -132,4 +132,3 @@ d.	Escalation Procedures
 e.	Governance Strategy.
 - Our governance strategy is rather non-hierarchical. Each member has their own specialities, and since there are so few of us in the team, we are a very tight knit team where decisions made are approved by most, if not all of the members. We believe in working together as a team, so that the final product can be as close as possible to what we originally envisioned.
 
-![](scrum.PNG)
