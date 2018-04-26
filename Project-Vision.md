@@ -38,7 +38,7 @@ The goals of the stakeholders are:
 - To have a website that is pleasant to the eyes
 - To have a website that is simple to use
 
-![](usecase.PNG)
+![](usecaseupdated.PNG)
 
 ***
 
