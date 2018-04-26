@@ -49,7 +49,7 @@ The estimated cost of the project ranges from rm2000 - rm6000, pending on additi
 ***
 # Release Plan
 
-![](gantt.PNG)
+![](ganttupdated.PNG)
 
 ***
 # Risk Management Strategy
