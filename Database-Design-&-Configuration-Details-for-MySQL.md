@@ -1,1 +1,1 @@
-![MySQL Database Design - Entity Relationship Diagram](https://ibb.co/mwmaLd)
+![MySQL Database Design - Entity Relationship Diagram](https://image.ibb.co/gJzvLd/databasedesign.png)
